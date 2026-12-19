@@ -20,5 +20,4 @@ artifacts:
 contracts:
   application: qits-agents-daemon
   pacts:
-    qits-agents-service: { packages: [maven] }
     qits-githost-goservice: { packages: [maven] }

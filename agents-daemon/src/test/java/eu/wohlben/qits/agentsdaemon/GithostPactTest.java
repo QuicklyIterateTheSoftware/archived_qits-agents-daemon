@@ -26,7 +26,7 @@ class GithostPactTest {
       GoldenInteraction.of(Trigger.event("SCMPublishCommit").from("MainFollower"), STATE, "getRepositoryRecord")
           .consumes("repository.name", "repository.projectId");
 
-  static final ConsumerPact PACT = ConsumerPact.of(AgentsServicePactTest.CONSUMER, GITHOST, REPOSITORY);
+  static final ConsumerPact PACT = ConsumerPact.of("qits-agents-daemon", GITHOST, REPOSITORY);
 
   @Test
   void aCommitWithoutANameIsNamedByItsRepositoryId() {
