@@ -44,7 +44,7 @@
              are published only when their content changes: 2026.1123.194720 is the newest jar, and
              qits-agents-service 2026.1124.93938 records byte-identical ones. -->
         <pact.version>4.7.5</pact.version>
-        <qits.pact-consumer.version>2026.1205.2328</qits.pact-consumer.version>
+        <qits.pact-consumer.version>2026.1219.153740</qits.pact-consumer.version>
         <qits.agents-golden-masters.version>2026.1207.152427</qits.agents-golden-masters.version>
         <qits.githost-golden-masters.version>2026.1217.92235</qits.githost-golden-masters.version>
 
